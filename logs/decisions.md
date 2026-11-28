@@ -7,6 +7,7 @@
 - **03:13** → `desk` **status** — The Wheelhouse: equity $84,021.06 · -5.58% on the $88,983 baseline · hunter trial $-2,508 after 52 buy(s)
 - **10:20** · `hunter` **hold** — No entry this weekend: nothing moved ≥ 1.5% (BTC/USD -0.8%, ETH/USD -0.6%). Cash is a position.
 - **18:15** · `hunter` **hold** — No entry this weekend: nothing moved ≥ 1.5% (BTC/USD -0.8%, ETH/USD -1.1%). Cash is a position.
+- **18:17** · `hunter` **hold** — No entry this weekend: nothing moved ≥ 1.5% (BTC/USD -0.8%, ETH/USD -1.0%). Cash is a position.
 
 ## 2026-11-27
 
