@@ -4,6 +4,18 @@
 
 - **13:50** · `steward` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
 - **14:06** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
+- **14:50** → `steward` **sell_put** — Offered to sell the XOM 04 Dec 157.5 put at ~0.69, a day limit at the mid that counts once it fills (0.44% of the $15,750 obligation). Delta -0.19 puts the strike 3.2% below spot — a price we would own this name at. The trade is a bet the week stays ordinary.
+- **14:50** 🛑 `risk` **veto** — Vetoed: CVX would be $20,500, past 20% of the account in one name.
+- **14:50** → `steward` **sell_put** — Offered to sell the KO 04 Dec 94 put at ~0.33, a day limit at the mid that counts once it fills (0.35% of the $9,400 obligation). Delta -0.19 puts the strike 2.5% below spot — a price we would own this name at. The trade is a bet the week stays ordinary.
+- **14:50** → `steward` **sell_put** — Offered to sell the WMT 04 Dec 125 put at ~0.32, a day limit at the mid that counts once it fills (0.26% of the $12,500 obligation). Delta -0.13 puts the strike 3.8% below spot — a price we would own this name at. The trade is a bet the week stays ordinary.
+- **14:50** → `steward` **sell_put** — Offered to sell the BAC 04 Dec 46.5 put at ~0.15, a day limit at the mid that counts once it fills (0.32% of the $4,650 obligation). Delta -0.13 puts the strike 5.1% below spot — a price we would own this name at. The trade is a bet the week stays ordinary.
+- **14:50** · `steward` **hold** — No DIS put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **14:51** → `steward` **sell_put** — Offered to sell the UBER 04 Dec 63 put at ~0.33, a day limit at the mid that counts once it fills (0.52% of the $6,300 obligation). Delta -0.18 puts the strike 4.3% below spot — a price we would own this name at. The trade is a bet the week stays ordinary.
+- **14:51** · `steward` **hold** — No PFE put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **14:51** · `steward` **hold** — No CSCO put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **14:51** → `steward` **sell_put** — Offered to sell the INTC 04 Dec 53 put at ~0.71, a day limit at the mid that counts once it fills (1.34% of the $5,300 obligation). Delta -0.19 puts the strike 8.7% below spot — a price we would own this name at. The trade is a bet the week stays ordinary.
+- **14:51** · `steward` **hold** — No T put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **14:51** · `steward` **hold** — No GM put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
 
 ## 2026-11-28
 
