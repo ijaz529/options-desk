@@ -16,6 +16,7 @@
 - **14:51** → `steward` **sell_put** — Offered to sell the INTC 04 Dec 58 put at ~0.28, a day limit at the mid that counts once it fills (0.48% of the $5,800 obligation). Delta -0.15 puts the strike 5.5% below spot — a price we would own this name at. The trade is a bet the week stays ordinary.
 - **14:51** · `steward` **hold** — No T put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
 - **14:51** · `steward` **hold** — No GM put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **14:55** → `steward` **stop** — Buying back at 0.69: the option has doubled against the 0.33 credit. The week is not ordinary — the rule says leave.
 
 ## 2026-12-02
 
