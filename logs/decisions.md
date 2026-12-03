@@ -56,6 +56,18 @@
 - **16:30** · `steward` **hold** — No GM put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
 - **16:38** · `hunter` **hold** — Trial budget spent: the Hunter is $2,508 down since 2026-09-30, past his $2,000 budget, so he stands down without reading the tape.
 - **16:45** · `hunter` **hold** — Trial budget spent: the Hunter is $2,508 down since 2026-09-30, past his $2,000 budget, so he stands down without reading the tape.
+- **16:46** · `steward` **hold** — No XOM put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **16:46** 🛑 `risk` **veto** — Vetoed: CVX would be $21,000, past 20% of the account in one name.
+- **16:46** · `steward` **hold** — Stopped out of a KO 04 Dec put already: nothing more is sold on it for this expiry (rule 11).
+- **16:46** · `steward` **hold** — Stopped out of a WMT 04 Dec put already: nothing more is sold on it for this expiry (rule 11).
+- **16:46** · `steward` **hold** — Already carrying BAC risk — one position per name.
+- **16:46** · `steward` **hold** — No DIS put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **16:46** · `steward` **hold** — Already carrying UBER risk — one position per name.
+- **16:46** · `steward` **hold** — No PFE put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **16:46** · `steward` **hold** — No CSCO put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **16:46** · `steward` **hold** — Already carrying INTC risk — one position per name.
+- **16:46** · `steward` **hold** — No T put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **16:46** · `steward` **hold** — No GM put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
 
 ## 2026-12-02
 
