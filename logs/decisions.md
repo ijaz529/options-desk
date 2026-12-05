@@ -4,6 +4,7 @@
 
 - **01:17** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
 - **01:20** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
+- **02:51** → `desk` **status** — The Wheelhouse: equity $84,105.29 · -5.48% on the $88,983 baseline · hunter trial $-2,508 after 52 buy(s)
 
 ## 2026-12-04
 
