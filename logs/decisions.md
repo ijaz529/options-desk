@@ -15,6 +15,18 @@
 - **06:16** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
 - **13:50** · `steward` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
 - **14:06** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
+- **14:50** → `steward` **sell_put** — Offered to sell the XOM 11 Dec 157.5 put at ~0.52, a day limit at the mid that counts once it fills (0.33% of the $15,750 obligation). Delta -0.17 puts the strike 3.1% below spot — a price we would own this name at. The trade is a bet the week stays ordinary.
+- **14:50** 🛑 `risk` **veto** — Vetoed: CVX would be $20,500, past 20% of the account in one name.
+- **14:50** · `steward` **hold** — Already carrying KO risk — one position per name.
+- **14:50** · `steward` **hold** — Already carrying WMT risk — one position per name.
+- **14:50** · `steward` **hold** — Already carrying BAC risk — one position per name.
+- **14:50** → `steward` **sell_put** — Offered to sell the DIS 11 Dec 130 put at ~0.41, a day limit at the mid that counts once it fills (0.32% of the $13,000 obligation). Delta -0.19 puts the strike 2.5% below spot — a price we would own this name at. The trade is a bet the week stays ordinary.
+- **14:50** → `steward` **sell_put** — Offered to sell the UBER 11 Dec 60 put at ~0.25, a day limit at the mid that counts once it fills (0.42% of the $6,000 obligation). Delta -0.15 puts the strike 4.6% below spot — a price we would own this name at. The trade is a bet the week stays ordinary.
+- **14:50** · `steward` **hold** — No PFE put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **14:51** · `steward` **hold** — No CSCO put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **14:51** · `steward` **hold** — Already carrying INTC risk — one position per name.
+- **14:51** · `steward` **hold** — No T put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **14:51** · `steward` **hold** — No GM put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
 
 ## 2026-12-07
 
