@@ -29,6 +29,7 @@
 - **14:50** · `steward` **hold** — No GM put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
 - **14:55** → `steward` **take_profit** — Buying back at 0.20: 69% of the 0.65 credit is banked, and the last cents are not worth the tail.
 - **15:05** · `hunter` **hold** — Trial budget spent: the Hunter is $2,508 down since 2026-09-30, past his $2,000 budget, so he stands down without reading the tape.
+- **16:56** → `steward` **take_profit** — Buying back at 0.15: 71% of the 0.52 credit is banked, and the last cents are not worth the tail.
 
 ## 2026-12-08
 
