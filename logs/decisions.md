@@ -31,6 +31,7 @@
 - **15:05** · `hunter` **hold** — Trial budget spent: the Hunter is $2,508 down since 2026-09-30, past his $2,000 budget, so he stands down without reading the tape.
 - **16:56** → `steward` **take_profit** — Buying back at 0.15: 71% of the 0.52 credit is banked, and the last cents are not worth the tail.
 - **18:06** · `hunter` **hold** — Trial budget spent: the Hunter is $2,508 down since 2026-09-30, past his $2,000 budget, so he stands down without reading the tape.
+- **18:55** → `steward` **stop** — Buying back at 1.07: the option has doubled against the 0.52 credit. The week is not ordinary — the rule says leave.
 
 ## 2026-12-08
 
