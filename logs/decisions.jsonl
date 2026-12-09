@@ -5086,3 +5086,4 @@
 {"ts": "2026-12-09T14:50:52+00:00", "agent": "steward", "action": "hold", "because": "Already carrying INTC risk — one position per name."}
 {"ts": "2026-12-09T14:50:52+00:00", "agent": "steward", "action": "hold", "because": "No T put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width."}
 {"ts": "2026-12-09T14:50:52+00:00", "agent": "steward", "action": "hold", "because": "No GM put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width."}
+{"ts": "2026-12-09T14:55:57+00:00", "agent": "steward", "action": "take_profit", "because": "Buying back at 0.20: 69% of the 0.65 credit is banked, and the last cents are not worth the tail.", "symbol": "INTC261211P00050000", "order_id": "8566274a-6eda-4ccd-8d8a-5bb2b4a47e08"}
