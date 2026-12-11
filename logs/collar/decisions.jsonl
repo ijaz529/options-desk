@@ -216,3 +216,4 @@
 {"ts": "2026-12-11T15:10:58+00:00", "agent": "collar", "action": "hold", "because": "The collar is in place until 31 Dec. It is never adjusted in between — that is the rule, whatever the market does."}
 {"ts": "2026-12-11T16:10:56+00:00", "agent": "collar", "action": "hold", "because": "The collar is in place until 31 Dec. It is never adjusted in between — that is the rule, whatever the market does."}
 {"ts": "2026-12-11T18:11:07+00:00", "agent": "collar", "action": "hold", "because": "The collar is in place until 31 Dec. It is never adjusted in between — that is the rule, whatever the market does."}
+{"ts": "2026-12-11T21:12:46+00:00", "agent": "collar", "action": "status", "because": "The Harbour: equity $96,362.60 · -3.64% on the $100,000 baseline · cash $22,858 · 4 position(s)", "equity": 96362.6, "baseline": 100000.0, "unrealized": -3637.22}
