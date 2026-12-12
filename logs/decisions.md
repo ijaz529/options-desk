@@ -13,6 +13,7 @@
 - **07:44** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
 - **09:53** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
 - **09:54** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
+- **10:20** 🛑 `risk` **veto** — Vetoed: account equity $84,133 is below the $85,424 kill switch — the desk is income-only, and a hunter crypto_spot is not income.
 
 ## 2026-12-11
 
