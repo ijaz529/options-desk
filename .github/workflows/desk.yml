@@ -56,7 +56,7 @@ on:
         description: 'which session to run (collar = The Harbour, condor = The Tollgate)'
         type: choice
         default: status
-        options: [status, steward, hunter, sweep, weekend, derisk, collar, condor, status-collar, status-condor]
+        options: [status, steward, hunter, sweep, weekend, derisk, collar, condor, status-collar, status-condor, orders]
 
 # the desk commits its own decision log — the default token is read-only
 permissions:
@@ -161,5 +161,11 @@ jobs:
             git pull --rebase && git push && break
             git checkout --theirs docs/WRITEUP.md logs/decisions.md 2>/dev/null || true
             git add docs/WRITEUP.md logs/decisions.md 2>/dev/null || true
-            GIT_EDITOR=true git rebase --continue || { git rebase --abort; sleep $((i*5)); }
+            # A refused push leaves no rebase in progress, so `rebase --abort` fails too; under bash -e
+            # that ended the step at the first refusal and the loop never retried. On 2 Dec 2026 the
+            # 14:55 sweep's two rows were lost that way (run #2916, "fatal error in commit_refs_rules").
+            GIT_EDITOR=true git rebase --continue || { git rebase --abort 2>/dev/null || true; sleep $((i*5)); }
           done
+          # five refusals in a row turn the run red; the diary is never left unpushed quietly
+          git fetch -q origin main && git merge-base --is-ancestor HEAD origin/main || {
+            echo "::error::The diary was not pushed after five tries."; exit 1; }

@@ -678,8 +678,23 @@ def status() -> None:
 
 
 # Which sessions belong to which team (STRATEGY.md "How teams are kept apart").
+def orders(days: int = 14) -> None:
+    """The broker's closed orders of the last `days` days, one line each, oldest first. Read-only:
+    nothing is placed and no diary row is written. It is how the diary is checked against what the
+    broker did (5 Dec 2026: the 2 Dec 14:55 sweep's two rows were never pushed)."""
+    since = (datetime.now(timezone.utc) - timedelta(days=days)).isoformat(timespec="seconds")
+    def val(x):
+        return getattr(x, "value", x)
+    for o in sorted(broker.closed_orders_since(since), key=lambda o: str(o.submitted_at)):
+        legs = ",".join(l.symbol for l in (getattr(o, "legs", None) or []))
+        print(f"{o.submitted_at} filled {o.filled_at} {o.symbol or legs} {val(o.side)} qty {o.qty} "
+              f"filled {o.filled_qty} limit {o.limit_price} avg {o.filled_avg_price} "
+              f"{val(o.status)} id {o.id}")
+
+
 WHEELHOUSE_SESSIONS = {"steward": steward_session, "hunter": hunter_session, "sweep": sweep,
-                       "weekend": weekend_session, "derisk": derisk, "status": status}
+                       "weekend": weekend_session, "derisk": derisk, "status": status,
+                       "orders": orders}
 
 
 def main(cmd: str) -> int:
