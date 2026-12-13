@@ -323,6 +323,8 @@
 - **15:18** · `hunter` **hold** — Trial budget spent: the Hunter is $2,508 down since 2026-09-30, past his $2,000 budget, so he stands down without reading the tape.
 - **18:05** · `hunter` **hold** — Trial budget spent: the Hunter is $2,508 down since 2026-09-30, past his $2,000 budget, so he stands down without reading the tape.
 - **18:58** → `steward` **take_profit** — Buying back at 0.16: 66% of the 0.47 credit is banked, and the last cents are not worth the tail.
+- **14:55** → `steward` **take_profit** — Buying back at 0.03 (filled at 0.03): 80% of the 0.15 credit is banked, and the last cents are not worth the tail. Rebuilt on 13 Dec 2026 from the broker's order record: the 2 Dec 14:55 sweep wrote this row but its push was refused and the retry loop stopped (run #2916), so it never reached the diary. The broker's mark at the time is not kept; the price is the order's limit and fill.
+- **14:55** → `steward` **take_profit** — Buying back at 0.10 (filled at 0.10): 70% of the 0.33 credit is banked, and the last cents are not worth the tail. Rebuilt on 13 Dec 2026 from the broker's order record: the 2 Dec 14:55 sweep wrote this row but its push was refused and the retry loop stopped (run #2916), so it never reached the diary. The broker's mark at the time is not kept; the price is the order's limit and fill.
 
 ## 2026-12-01
 
