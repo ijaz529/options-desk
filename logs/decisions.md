@@ -3,6 +3,7 @@
 ## 2026-12-13
 
 - **02:00** · `hunter` **hold** — No entry this weekend: nothing moved ≥ 1.5% (BTC/USD +0.5%, ETH/USD +0.6%). Cash is a position.
+- **02:06** · `hunter` **hold** — No entry this weekend: nothing moved ≥ 1.5% (BTC/USD +0.5%, ETH/USD +0.5%). Cash is a position.
 
 ## 2026-12-12
 

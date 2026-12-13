@@ -5164,3 +5164,4 @@
 {"ts": "2026-12-12T10:20:53+00:00", "agent": "risk", "action": "veto", "because": "Vetoed: account equity $84,133 is below the $85,424 kill switch — the desk is income-only, and a hunter crypto_spot is not income.", "gate": "kill-switch", "symbol": "BTC/USD"}
 {"ts": "2026-12-12T10:57:55+00:00", "agent": "desk", "action": "status", "because": "The Wheelhouse: equity $84,133.44 · -5.45% on the $88,983 baseline · hunter trial $-2,508 after 52 buy(s)", "equity": 84133.44, "baseline": 88983.0, "hunter_trial_pnl": -2508.0, "hunter_buys": 52}
 {"ts": "2026-12-13T02:00:44+00:00", "agent": "hunter", "action": "hold", "because": "No entry this weekend: nothing moved ≥ 1.5% (BTC/USD +0.5%, ETH/USD +0.6%). Cash is a position."}
+{"ts": "2026-12-13T02:06:48+00:00", "agent": "hunter", "action": "hold", "because": "No entry this weekend: nothing moved ≥ 1.5% (BTC/USD +0.5%, ETH/USD +0.5%). Cash is a position."}
