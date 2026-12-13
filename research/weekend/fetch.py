@@ -9,7 +9,8 @@ Output: data/<SYMBOL>_opt.pkl, data/<SYMBOL>_stk.pkl, and data/calendar.json (th
 The put window became two arguments on 13 Dec 2026: the Steward's strike test reads 0.77 to 1.06
 (docs/STEWARD_STRIKE_PREREG.md). From the same date a half-day's close is the last hourly bar that
 opens before the market's own close (13:00 New York), not the 15:00 bar, which is after hours or
-missing then; until then an expiry whose reference day was a half-day was not fetched at all."""
+missing then: until then the strikes of an expiry whose reference day was a half-day were built
+around an after-hours price, or not fetched at all where that bar was missing."""
 import datetime as dt, json, sys, math
 from concurrent.futures import ThreadPoolExecutor
 import pandas as pd
@@ -40,9 +41,10 @@ def frame(bars, sym):
 stk = frame(get(STK, {"symbols": SYM, "timeframe": "1Hour", "start": f"{START - dt.timedelta(days=20)}T00:00:00Z",
                       "end": STK_END.strftime("%Y-%m-%dT%H:%M:%SZ"), "feed": "sip", "adjustment": "raw",
                       "limit": 10000})["bars"], SYM)
-stk.to_pickle(DATA / f"{SYM}_stk.pkl")
-# the market's closes, kept beside the bars so a replay reads the same ones: "16:00", or "13:00" on a half-day
+# the market's closes, read before anything is written so a failed call leaves the old files whole,
+# and kept beside the bars so a replay reads the same ones: "16:00", or "13:00" on a half-day
 cal = {c["date"]: c["close"] for c in raw(CAL, {"start": str(START - dt.timedelta(days=20)), "end": str(END)})}
+stk.to_pickle(DATA / f"{SYM}_stk.pkl")
 if (DATA / "calendar.json").exists():
     cal = {**json.load(open(DATA / "calendar.json")), **cal}
 json.dump(cal, open(DATA / "calendar.json", "w"), indent=0, sort_keys=True)
