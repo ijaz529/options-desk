@@ -220,3 +220,4 @@
 {"ts": "2026-12-12T10:59:32+00:00", "agent": "collar", "action": "status", "because": "The Harbour: equity $96,132.60 · -3.87% on the $100,000 baseline · cash $22,858 · 4 position(s)", "equity": 96132.6, "baseline": 100000.0, "unrealized": -3867.22}
 {"ts": "2026-12-14T14:10:50+00:00", "agent": "collar", "action": "hold", "because": "The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement."}
 {"ts": "2026-12-14T15:10:57+00:00", "agent": "collar", "action": "hold", "because": "The collar is in place until 31 Dec. It is never adjusted in between — that is the rule, whatever the market does."}
+{"ts": "2026-12-14T16:10:57+00:00", "agent": "collar", "action": "hold", "because": "The collar is in place until 31 Dec. It is never adjusted in between — that is the rule, whatever the market does."}
