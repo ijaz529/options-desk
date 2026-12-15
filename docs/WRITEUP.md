@@ -1,6 +1,6 @@
 # The Options Desk — one page
 
-*Generated 15 Dec 2026 12:02 UTC from the running system;
+*Generated 15 Dec 2026 13:15 UTC from the running system;
 every number below is imported from the code it describes.*
 
 ## AI logic
