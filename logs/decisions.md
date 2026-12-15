@@ -15,6 +15,8 @@
 - **14:05** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
 - **14:22** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
 - **14:24** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
+- **14:35** → `steward` **stop** — Buying back at 0.43: the option has doubled against the 0.20 credit. The week is not ordinary — the rule says leave.
+- **14:35** → `steward` **stop** — Buying back at 1.38: the option has doubled against the 0.54 credit. The week is not ordinary — the rule says leave.
 
 ## 2026-12-14
 
