@@ -6,6 +6,18 @@
 - **00:36** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
 - **13:51** · `steward` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
 - **14:05** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
+- **14:51** · `steward` **hold** — Stopped out of a XOM 18 Dec put already: nothing more is sold on it for this expiry (rule 11).
+- **14:51** · `steward` **hold** — No CVX put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **14:51** · `steward` **hold** — Already carrying KO risk — one position per name.
+- **14:51** · `steward` **hold** — Stopped out of a WMT 18 Dec put already: nothing more is sold on it for this expiry (rule 11).
+- **14:51** → `steward` **sell_put** — Offered to sell the BAC 18 Dec 44 put at ~0.11, a day limit at the mid that counts once it fills (0.25% of the $4,400 obligation). Delta -0.16 puts the strike 2.6% below spot — a price we would own this name at. The trade is a bet the week stays ordinary.
+- **14:51** · `steward` **hold** — No DIS put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **14:51** · `steward` **hold** — Stopped out of a UBER 18 Dec put already: nothing more is sold on it for this expiry (rule 11).
+- **14:51** · `steward` **hold** — Stopped out of a PFE 18 Dec put already: nothing more is sold on it for this expiry (rule 11).
+- **14:51** · `steward` **hold** — No CSCO put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **14:51** · `steward` **hold** — Stopped out of a INTC 18 Dec put already: nothing more is sold on it for this expiry (rule 11).
+- **14:51** · `steward` **hold** — No T put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **14:51** · `steward` **hold** — No GM put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
 
 ## 2026-12-16
 
