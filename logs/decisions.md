@@ -59,6 +59,18 @@
 - **18:59** · `steward` **hold** — No GM put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
 - **19:03** · `hunter` **hold** — Trial budget spent: the Hunter is $2,508 down since 2026-09-30, past his $2,000 budget, so he stands down without reading the tape.
 - **19:13** · `hunter` **hold** — Trial budget spent: the Hunter is $2,508 down since 2026-09-30, past his $2,000 budget, so he stands down without reading the tape.
+- **19:14** · `steward` **hold** — Stopped out of a XOM 18 Dec put already: nothing more is sold on it for this expiry (rule 11).
+- **19:14** · `steward` **hold** — No CVX put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **19:14** · `steward` **hold** — No KO put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **19:14** · `steward` **hold** — Stopped out of a WMT 18 Dec put already: nothing more is sold on it for this expiry (rule 11).
+- **19:14** · `steward` **hold** — Already carrying BAC risk — one position per name.
+- **19:14** · `steward` **hold** — No DIS put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **19:14** · `steward` **hold** — Stopped out of a UBER 18 Dec put already: nothing more is sold on it for this expiry (rule 11).
+- **19:14** · `steward` **hold** — Stopped out of a PFE 18 Dec put already: nothing more is sold on it for this expiry (rule 11).
+- **19:14** · `steward` **hold** — No CSCO put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **19:14** · `steward` **hold** — Stopped out of a INTC 18 Dec put already: nothing more is sold on it for this expiry (rule 11).
+- **19:14** · `steward` **hold** — No T put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
+- **19:14** · `steward` **hold** — No GM put earns its keep today: nothing in the delta band paid the premium floor with a market tight enough to trust, and no 20/10 put spread paid a tenth of its width.
 
 ## 2026-12-16
 
