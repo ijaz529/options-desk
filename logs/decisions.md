@@ -3,6 +3,8 @@
 ## 2026-12-19
 
 - **00:17** → `desk` **status** — The Wheelhouse: equity $83,888.79 · -5.72% on the $88,983 baseline · hunter trial $-2,508 after 52 buy(s)
+- **10:21** 🛑 `risk` **veto** — Vetoed: account equity $83,889 is below the $85,424 kill switch — the desk is income-only, and a hunter crypto_spot is not income.
+- **10:21** 🛑 `risk` **veto** — Vetoed: account equity $83,889 is below the $85,424 kill switch — the desk is income-only, and a hunter crypto_spot is not income.
 
 ## 2026-12-18
 
