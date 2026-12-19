@@ -7,6 +7,8 @@
 - **10:21** 🛑 `risk` **veto** — Vetoed: account equity $83,889 is below the $85,424 kill switch — the desk is income-only, and a hunter crypto_spot is not income.
 - **15:28** 🛑 `risk` **veto** — Vetoed: account equity $83,889 is below the $85,424 kill switch — the desk is income-only, and a hunter crypto_spot is not income.
 - **15:28** 🛑 `risk` **veto** — Vetoed: account equity $83,889 is below the $85,424 kill switch — the desk is income-only, and a hunter crypto_spot is not income.
+- **15:30** 🛑 `risk` **veto** — Vetoed: account equity $83,889 is below the $85,424 kill switch — the desk is income-only, and a hunter crypto_spot is not income.
+- **15:30** 🛑 `risk` **veto** — Vetoed: account equity $83,889 is below the $85,424 kill switch — the desk is income-only, and a hunter crypto_spot is not income.
 
 ## 2026-12-18
 
