@@ -19,6 +19,7 @@
 - **15:06** · `hunter` **hold** — Trial budget spent: the Hunter is $2,508 down since 2026-09-30, past his $2,000 budget, so he stands down without reading the tape.
 - **18:06** · `hunter` **hold** — Trial budget spent: the Hunter is $2,508 down since 2026-09-30, past his $2,000 budget, so he stands down without reading the tape.
 - **18:35** → `steward` **take_profit** — Buying back at 0.08: 67% of the 0.24 credit is banked, and the last cents are not worth the tail.
+- **20:56** → `steward` **take_profit** — Buying back at 0.15: 66% of the 0.44 credit is banked, and the last cents are not worth the tail.
 
 ## 2026-12-19
 
