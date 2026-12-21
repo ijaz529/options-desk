@@ -21,6 +21,7 @@
 - **18:35** → `steward` **take_profit** — Buying back at 0.08: 67% of the 0.24 credit is banked, and the last cents are not worth the tail.
 - **20:56** → `steward` **take_profit** — Buying back at 0.15: 66% of the 0.44 credit is banked, and the last cents are not worth the tail.
 - **21:51** · `steward` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
+- **21:56** · `steward` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
 
 ## 2026-12-19
 
