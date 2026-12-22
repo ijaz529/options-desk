@@ -28,6 +28,7 @@
 - **20:31** · `steward` **hold** — Only 29 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round.
 - **20:35** · `steward` **hold** — Only 24 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round.
 - **20:49** · `hunter` **hold** — Only 11 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round.
+- **20:52** · `hunter` **hold** — Only 7 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round.
 
 ## 2026-12-21
 
