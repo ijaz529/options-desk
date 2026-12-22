@@ -286,3 +286,6 @@
 {"ts": "2026-12-22T16:20:57+00:00", "agent": "condor", "action": "hold", "because": "No SPY condor today: no standard monthly expiry is 25–45 days away."}
 {"ts": "2026-12-22T16:20:57+00:00", "agent": "condor", "action": "hold", "because": "No QQQ condor today: no standard monthly expiry is 25–45 days away."}
 {"ts": "2026-12-22T16:20:58+00:00", "agent": "condor", "action": "hold", "because": "No IWM condor today: no standard monthly expiry is 25–45 days away."}
+{"ts": "2026-12-22T18:21:20+00:00", "agent": "condor", "action": "hold", "because": "No SPY condor today: no standard monthly expiry is 25–45 days away."}
+{"ts": "2026-12-22T18:21:21+00:00", "agent": "condor", "action": "hold", "because": "No QQQ condor today: no standard monthly expiry is 25–45 days away."}
+{"ts": "2026-12-22T18:21:21+00:00", "agent": "condor", "action": "hold", "because": "No IWM condor today: no standard monthly expiry is 25–45 days away."}
