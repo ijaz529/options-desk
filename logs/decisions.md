@@ -22,6 +22,7 @@
 - **18:05** · `hunter` **hold** — Trial budget spent: the Hunter is $2,508 down since 2026-09-30, past his $2,000 budget, so he stands down without reading the tape.
 - **20:01** · `steward` **hold** — Only 58 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round.
 - **20:11** · `steward` **hold** — Only 49 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round.
+- **20:24** · `steward` **hold** — Only 36 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round.
 
 ## 2026-12-21
 
