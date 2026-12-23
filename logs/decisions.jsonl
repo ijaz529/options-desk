@@ -5531,3 +5531,4 @@
 {"ts": "2026-12-23T20:15:39+00:00", "agent": "steward", "action": "hold", "because": "Only 44 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round."}
 {"ts": "2026-12-23T20:37:20+00:00", "agent": "hunter", "action": "hold", "because": "Only 23 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round."}
 {"ts": "2026-12-23T20:44:26+00:00", "agent": "hunter", "action": "hold", "because": "Only 16 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round."}
+{"ts": "2026-12-23T23:27:31+00:00", "agent": "hunter", "action": "hold", "because": "The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement."}
