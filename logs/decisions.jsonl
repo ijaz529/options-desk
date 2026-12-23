@@ -5529,3 +5529,4 @@
 {"ts": "2026-12-23T20:05:24+00:00", "agent": "steward", "action": "hold", "because": "Only 55 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round."}
 {"ts": "2026-12-23T20:06:37+00:00", "agent": "hunter", "action": "hold", "because": "Only 53 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round."}
 {"ts": "2026-12-23T20:15:39+00:00", "agent": "steward", "action": "hold", "because": "Only 44 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round."}
+{"ts": "2026-12-23T20:37:20+00:00", "agent": "hunter", "action": "hold", "because": "Only 23 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round."}
