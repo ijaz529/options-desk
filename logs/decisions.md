@@ -64,6 +64,7 @@
 - **20:37** · `hunter` **hold** — Only 23 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round.
 - **20:44** · `hunter` **hold** — Only 16 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round.
 - **23:27** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
+- **23:29** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
 
 ## 2026-12-22
 
