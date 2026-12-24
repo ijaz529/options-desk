@@ -51,6 +51,7 @@ def test_stopped_names_reads_the_diary_for_this_expiry_only():
 def _session(monkeypatch, earnings, diary_rows=()):
     """One Steward session on a single name with a put that qualifies; returns (rows, sold)."""
     rows, sold = [], []
+    monkeypatch.setattr(run, "STEWARD_STOOD_DOWN", "")       # his rules as he ran them
     monkeypatch.setattr(run, "UNIVERSE", ["INTC"])
     monkeypatch.setattr(run, "_entries_blocked", lambda agent: False)
     monkeypatch.setattr(run, "next_weekly_friday", lambda today=None: EXPIRY)
@@ -80,6 +81,7 @@ def test_the_session_holds_through_a_report(monkeypatch):
     today = datetime.now(timezone.utc).date()
     expiry = today + timedelta(days=2)
     rows, sold = [], []
+    monkeypatch.setattr(run, "STEWARD_STOOD_DOWN", "")       # his rules as he ran them
     monkeypatch.setattr(run, "UNIVERSE", ["INTC"])
     monkeypatch.setattr(run, "_entries_blocked", lambda agent: False)
     monkeypatch.setattr(run, "next_weekly_friday", lambda t=None: expiry)
@@ -190,3 +192,18 @@ def test_pnl_since_reads_past_the_first_500_orders(monkeypatch):
     monkeypatch.setattr(broker, "trading", lambda: fake)
     assert broker.pnl_since({"MU261023P00875000"}, "2026-09-30T00:00:00Z") == 325.0
     assert fake.calls == 2 and len(broker.closed_orders_since("2026-09-30T00:00:00Z")) == 602
+
+
+# stood down by the owner, 24 Dec 2026 (STRATEGY.md "Judged 23 Dec 2026")
+
+def test_the_stood_down_steward_writes_one_row_and_reads_nothing(monkeypatch):
+    rows = []
+    monkeypatch.setattr(log, "record", lambda agent, action, because, **kw: rows.append((agent, action, because)))
+    def refuse(*a, **k):
+        raise AssertionError("a stood-down Steward reads nothing and sells nothing")
+    for name in ("market_clock", "account_state", "open_orders", "weekly_puts", "sell_put", "mleg", "earnings_dates"):
+        monkeypatch.setattr(broker, name, refuse)
+    monkeypatch.setattr(run, "_entries_blocked", refuse)
+    run.steward_session()
+    assert len(rows) == 1 and rows[0][:2] == ("steward", "hold") and "Stood down" in rows[0][2]
+    assert run.STEWARD_STOOD_DOWN == "2026-12-24"
