@@ -216,3 +216,80 @@ out for earnings, seen and hold-out together.
 **The expectation for N10, marked.** "Within $150 of −$546 at a cent": wrong, +$227, the window, as
 traced. "−$300 to +$300 in the hold-out": wrong, −$577. "Stops a fifth to 30% of trades": right,
 29.6%.
+
+### Every arm (run #3)
+
+Run #3 fetched the same data again, 12:06 to 12:22 UTC, with run #2's earnings dates: the same bar
+and contract counts for every name, and the same N10 to the dollar. Every figure below is printed in
+its job log; the trades and the per-name figures are in its artifact, kept 90 days, which this session
+could not download, so they are not set out here. No code was mended during the run.
+
+**A cent a share**
+
+| Arm | Trades | Stops | Total | A year | First half | Second half | Worst week | Deepest fall | 6 Oct to 6 Nov | Median credit | Hold-out |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| N10 | 1,195 | 354 (29.6%) | +$227 | +$86 | −$402 | +$629 | −$656 | −$1,965 | −$329 | 0.24 | −$577 (21 stops in 46) |
+| D10 | 665 | 153 (23.0%) | +$1,521 | +$579 | +$518 | +$1,003 | −$211 | −$469 | −$160 | 0.16 | −$240 (18 in 42) |
+| D30 | 1,012 | 332 (32.8%) | −$1,224 | −$466 | −$367 | −$857 | −$737 | −$2,818 | −$959 | 0.44 | −$1,994 (23 in 46) |
+| C30 | 449 | 112 (24.9%) | +$2,002 | +$762 | +$995 | +$1,007 | −$538 | −$1,186 | −$470 | 0.40 | −$482 (12 in 28) |
+
+**Three cents a share** (the same trades)
+
+| Arm | Total | A year | First half | Second half | Worst week | Deepest fall | 6 Oct to 6 Nov | Hold-out |
+|---|---|---|---|---|---|---|---|---|
+| N10 | −$4,541 | −$1,730 | −$2,738 | −$1,803 | −$696 | −$4,617 | −$477 | −$761 |
+| D10 | −$1,101 | −$419 | −$620 | −$481 | −$251 | −$1,129 | −$256 | −$404 |
+| D30 | −$5,258 | −$2,003 | −$2,311 | −$2,947 | −$769 | −$5,320 | −$1,115 | −$2,178 |
+| C30 | +$212 | +$81 | +$429 | −$217 | −$562 | −$1,559 | −$546 | −$594 |
+
+**Against N10, the seen span**
+
+| Candidate | A cent: lead a year (without its top name) | t | Three cents: lead a year (without its top name) | t |
+|---|---|---|---|---|
+| D10 | +$493 (+$299 without INTC) | 0.89 | +$1,310 (+$1,084 without XOM) | 2.35 |
+| D30 | −$553 (−$806 without XOM) | −0.93 | −$273 (−$540 without XOM) | −0.47 |
+| C30 | +$676 (+$500 without GM) | 2.13 | +$1,810 (+$1,517 without GM) | 5.54 |
+
+**The six lines** (met at a cent / at three cents; a pass needs every line at both)
+
+| Line | D10 | D30 | C30 |
+|---|---|---|---|
+| 1 above zero, whole span and each half | yes / no (−$1,101) | no / no | yes / no (second half −$217) |
+| 2 at least $1,050 a year ahead of N10, also without its top name | no ($493) / yes | no / no | no ($676) / yes |
+| 3 weekly difference t at least 2.15 | no (0.89) / yes (2.35) | no / no | no (2.127) / yes (5.54) |
+| 4 no deeper fall; the fall weeks above zero or a smaller loss | yes / yes | no / no | no (−$470 against −$329) / no (−$546 against −$477) |
+| 5 stops under a third of trades | yes (23.0%) / yes | yes (32.8%) / yes | yes (24.9%) / yes |
+| 6 hold-out: not behind N10, stops under a third | no (stops 42.9%) / no | no (behind; 50%) / no | no (stops 42.9%) / no |
+
+**The verdict: moved one at a time, no strike or floor met all six lines of the bar.** Every
+candidate failed line 6: in the five hold-out weeks each stopped out of more than two puts in five.
+D10 and C30 also each failed a line at each cost; D30 failed five of the six at both.
+
+**What follows,** as written above for a fail: rules 2 and 3 stay as written, with rules 10 to 12.
+The review row's remedy is spent: he missed his bar, and its test found nothing to mend. The row
+names no next step; whether he keeps running is the owner's dated decision at his review. No other
+strike or floor is tried on this history.
+
+**What the test shows that it did not ask, as description only.** On the seen span C30 and D10 were
+ahead of N10 at both costs, and C30 was the only arm above zero at three cents (+$212): a floor in
+cents kept the trades whose credit could carry a cost, as its reason said. Neither held up where it
+was judged: C30's t at a cent fell just short (2.127), it lost more than N10 in the autumn's fall
+weeks, and in the hold-out all four arms lost, the candidates stopping out of 43% to 50% of their
+puts. This is not a case for C30: the pre-registration's line 3 and its hold-out exist for this, and
+a second look at the same history is ruled out above.
+
+**The expectation, marked**
+
+| Stated before the data was read | Result |
+|---|---|
+| D10 under half N10's trades | wrong: 665 against 1,195, 56% |
+| D10 below zero at three cents | right: −$1,101 |
+| D10 fails lines 1 and 2 | half right: line 2 at a cent, line 1 at three cents |
+| D30 credits about 1.7 times N10's | right: a median of 0.44 against 0.24 |
+| D30 the largest total of the four at a cent | wrong: the smallest, −$1,224 |
+| D30 a deeper fall than N10's; fails line 4 | right |
+| C30 under half N10's trades | right: 449, 38% |
+| C30 mostly XOM, CVX and Uber | not read: the counts by name are in the artifact |
+| C30 ahead of N10 at three cents by under $1,050 a year | wrong: $1,810 ahead |
+| C30 about level at a cent; fails line 2 | wrong: $676 ahead; it did fail line 2 at a cent |
+| No arm passes | right |
