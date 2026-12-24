@@ -19,6 +19,7 @@
 - **15:05** · `hunter` **hold** — Trial budget spent: the Hunter is $2,508 down since 2026-09-30, past his $2,000 budget, so he stands down without reading the tape.
 - **16:51** → `desk` **status** — The Wheelhouse: equity $83,986.26 · -5.62% on the $88,983 baseline · hunter trial $-2,508 after 52 buy(s)
 - **18:06** · `hunter` **hold** — The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement.
+- **19:40** · `steward` **hold** — Stood down by the owner's decision of 24 Dec 2026 (STRATEGY.md "Judged 23 Dec 2026"): after 60 sessions his bar was missed on all three lines and the strike test found nothing to mend, so no put, spread or covered call is sold.
 
 ## 2026-12-23
 
