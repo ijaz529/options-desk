@@ -176,3 +176,43 @@ never fetched. A pass says a rule did better here, not that he has an edge (eure
   is mended in the code only, never a rule, arm or threshold, and the results say so.
 - Adopted as it stands on Sat 14 Nov 2026, before the open (9:30 New York) on **Mon 16 Nov
   2026**, the deadline this draft set; the hold-out is therefore the five expiries above.
+
+---
+
+## Results (appended 24 Dec 2026)
+
+**The run.** `research/weekend/steward_strike.py`, as committed on 13 Dec (`cda2a1e`, `cb5ea45`,
+merged in `ef1ef14`), run in GitHub Actions by `.github/workflows/strike-test.yml` (`b09e6f5`),
+because the market-data keys are this repository's secrets. The reminder set for 21:10 UTC on 23 Dec
+arrived 14 hours late, so the run began at 11:46 UTC on Thu 24 Dec, after the close of his 60th
+session, as the pre-registration requires. Fetched 11:47 to 12:02 UTC: the twelve names, strikes
+0.77 to 1.06, 146 weekly expiries each from 4 Mar to 18 Dec 2026. The data check passed: 138 seen
+weeks split 69/69, 5 hold-out weeks, every name present and with Yahoo history; 131 name-weeks left
+out for earnings, seen and hold-out together.
+
+### N10, read first and alone (run #2, a cent a share)
+
+| | Trades | Stops | Total | First half | Second half | 6 Oct to 6 Nov 2026 | Hold-out |
+|---|---|---|---|---|---|---|---|
+| N10, strikes 0.77-1.06 | 1,195 | 354 (29.6%) | **+$227** | −$402 | +$629 | −$329 | −$577 (46 trades, 21 stops) |
+| N10, strikes 0.88-1.03 (the check) | 1,103 | 332 (30.1%) | −$593 | −$834 | +$241 | −$253 | −$486 (42 trades, 19 stops) |
+| N10 of 12 Nov | 1,100 | | −$546 | −$755 | +$209 | −$253 | |
+
+**The gap, traced before any candidate was read.** N10 on the wider window is $773 above the
+−$546 of 12 Nov, more than the $150 this file sets, so it was traced first:
+- On the old window the same code gives −$593 from 1,103 trades: $47 and three trades from 12 Nov,
+  and the same −$253 in the fall weeks. The $47 is the sum of three stated changes: the half-day
+  reference close (three seen expiries whose reference day was a half-day: 13 Dec 2024, 18 Jul 2025,
+  12 Dec 2025), Yahoo's earnings dates as read on 24 Dec rather than 12 Nov, and a fresh download.
+  They are not separated: the 12 Nov files are on the owner's machine.
+- The other $820 is the window, change 2 above. On 0.88-1.03, 108 name-weeks had N10's strike
+  outside the fetched strikes and 82 picks sat on the window's last strike; on 0.77-1.06, 23 and 14.
+  The wider window adds 92 trades and moves picks off the edge to the strike nearest −0.20. It lifts
+  both halves (+$432 and +$388) and costs $76 in the fall weeks.
+- So the gap is the change the pre-registration named, not a fault, and no code was mended. The
+  candidates are judged against N10 on the wider window, as fixed. (The deepest fall here counts the
+  start as a peak, which 12 Nov's did not, so it is not set beside 12 Nov's.)
+
+**The expectation for N10, marked.** "Within $150 of −$546 at a cent": wrong, +$227, the window, as
+traced. "−$300 to +$300 in the hold-out": wrong, −$577. "Stops a fifth to 30% of trades": right,
+29.6%.
