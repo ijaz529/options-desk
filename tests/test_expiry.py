@@ -132,6 +132,7 @@ def test_the_steward_sells_the_thursday_expiry_in_christmas_week(monkeypatch):
     """Mon 21 Dec 2026: the coming Friday is Christmas Day, so his puts are the 24 Dec ones. Before
     14 Nov he asked for 25 Dec contracts, found none, and wrote 'no put earns its keep' twelve times."""
     rows, sold, asked = [], [], []
+    monkeypatch.setattr(run, "STEWARD_STOOD_DOWN", "")       # his rules as he ran them
     monkeypatch.setattr(run, "UNIVERSE", ["KO"])
     monkeypatch.setattr(run, "_entries_blocked", lambda agent: False)
     monkeypatch.setattr(run, "next_weekly_friday", lambda today=None: date(2026, 12, 25))

@@ -250,7 +250,19 @@ def stopped_names(rows: list[dict], expiry: date) -> set[str]:
     return out
 
 
+# The owner's decision of 24 Dec 2026 (STRATEGY.md "Judged 23 Dec 2026"): after 60 sessions his bar was
+# missed on all three lines and the strike test found nothing to mend, so the Steward is stood down.
+# Reopening him is a dated decision written there first; then this is set to "".
+STEWARD_STOOD_DOWN = "2026-12-24"
+
+
 def steward_session() -> None:
+    if STEWARD_STOOD_DOWN:
+        log.record("steward", "hold",
+                   "Stood down by the owner's decision of 24 Dec 2026 (STRATEGY.md \"Judged 23 Dec 2026\"): "
+                   "after 60 sessions his bar was missed on all three lines and the strike test found "
+                   "nothing to mend, so no put, spread or covered call is sold.")
+        return
     # a slot GitHub delivers hours late must not place puts on a shut market (28 Sep 2026)
     if _entries_blocked("steward"):
         return
