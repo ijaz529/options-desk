@@ -40,6 +40,70 @@ same strategy, so its behaviour can be watched over weeks rather than one week:
 3. **De-risk is manual only.** It was scheduled for the contest's final session;
    with no final session it runs only on `workflow_dispatch`.
 
+## Judged 23 Dec 2026 — the Steward after 60 sessions *(drafted by Claude on 24 Dec for the owner; not adopted)*
+
+**The record.** Sessions 1 to 60, from Wed 30 Sep to Wed 23 Dec 2026, from the diary (the two rows
+the 2 Dec sweep lost are counted, rebuilt from the broker's orders) and the broker's equity.
+
+| | Puts closed | Stopped | Net premium at the diary's exit prices |
+|---|---|---|---|
+| 30 Sep to 11 Nov, sessions 1 to 31, before rules 10 to 12 | 70 | 33 (47.1%) | −$3,024 |
+| 12 Nov to 23 Dec, sessions 32 to 60, with rules 10 to 12 | 38 | 17 (44.7%) | −$344 |
+| All 60 sessions | 108 | 50 (46.3%) | −$3,368 |
+
+- The 58 puts that took profit kept $27.53 each on average; the 50 stopped cost $99.30 each.
+- Intel was 26 of the puts and −$2,246 of the result.
+- No put was assigned and no spread was sold. One covered call was written, on the KO shares
+  assigned in September.
+- **Equity at the close of 23 Dec: $83,986.26**, all cash, −$4,996.74 (−5.62%) on the $88,983
+  baseline. The Hunter's trial is −$2,508 of the fall.
+- The diary's exit prices are marks, not fills: for 30 Sep to 11 Nov the broker's fills came to
+  −$2,808 ("Amended 12 Nov 2026") against the −$3,024 above. So the rows do not sum exactly to
+  the equity.
+
+**Against his bar** (Review goals):
+
+| Bar | At 60 sessions | Met |
+|---|---|---|
+| Equity above the $88,983 baseline after costs | $83,986.26 | no |
+| No kill-switch trip | tripped on 9 Nov, session 29 | no |
+| Stops under a third of puts sold | 50 of 108, 46.3% | no |
+
+**The row's remedy, spent.** As his row says for a miss, the strike and premium-floor rules went to
+a pre-registered test (`docs/STEWARD_STRIKE_PREREG.md`, run on 24 Dec). Its result: moved one at a
+time, no strike or floor met all six lines of the bar. Rules 2 and 3 stay as written.
+
+Every history his rules have been replayed on says the same:
+- his twelve names over 2.6 years, at a cent a share, came to about nothing: −$546 on 12 Nov, and
+  +$227 on 24 Dec on the wider strikes;
+- at three cents they lose about $1,730 a year;
+- index funds as put spreads lost $16,579 (12 Nov).
+
+**The decision the row leaves to the owner.** *(Owner.)* Whether he keeps running:
+
+1. **Stand him down (recommended).**
+   - From a stated session no put is sold. The Steward's round writes one hold row saying so.
+   - The sweeps still close anything open (nothing is open), and the Wheelhouse holds cash.
+   - The Hunter stays locked out, and the 60-session record stays as it is.
+   - Why: the live record and both replays agree that these rules do not earn their costs, and no
+     strike or floor tried did better. Selling them on records a loss already measured.
+   - To build: a stand-down in `steward_session` with a test, and this page amended on the same date.
+2. **Keep him running, unchanged, as a paper record.**
+   - Before any further session, his review row is rewritten: a judgement date or trade count, a
+     bar, a baseline ($88,983 kept or a re-base, saying which), and whether the 9 Nov trip still
+     counts.
+   - On the evidence above, he would earn about nothing at a cent a share and lose at real costs.
+3. **Change him.** Only through a new pre-registered test on data not yet read.
+   - This history is spent for the strike and the floor.
+   - Index funds failed on 12 Nov.
+   - The floor in cents (C30) did better than his rules on the replayed years but failed the bar,
+     so it is a question for new data, not this history.
+   - A test on new data would take months of sessions.
+
+**If adopted,** his row in the Review goals reads: "judged 23 Dec 2026: the bar missed on all three
+lines; the strike test found nothing to mend; [stood down from <date> | kept running under the row
+below]".
+
 ## Amended 12 Nov 2026 — the Steward after six weeks: earnings, re-entry and a price check
 
 **The reading that led here.** From the broker's own fills, 30 Sep to 11 Nov 2026, with the
