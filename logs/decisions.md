@@ -1,5 +1,9 @@
 # The desk's decision log
 
+## 2026-12-26
+
+- **01:03** → `desk` **status** — The Wheelhouse: equity $83,986.26 · -5.62% on the $88,983 baseline · hunter trial $-2,508 after 52 buy(s)
+
 ## 2026-12-25
 
 - **13:50** · `steward` **hold** — Stood down by the owner's decision of 24 Dec 2026 (STRATEGY.md "Judged 23 Dec 2026"): after 60 sessions his bar was missed on all three lines and the strike test found nothing to mend, so no put, spread or covered call is sold.
