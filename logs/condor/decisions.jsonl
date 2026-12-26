@@ -305,3 +305,4 @@
 {"ts": "2026-12-25T16:21:02+00:00", "agent": "condor", "action": "hold", "because": "The market is closed — nothing is priced, so nothing is opened or closed this round."}
 {"ts": "2026-12-25T18:20:47+00:00", "agent": "condor", "action": "hold", "because": "The market is closed — nothing is priced, so nothing is opened or closed this round."}
 {"ts": "2026-12-25T21:20:02+00:00", "agent": "condor", "action": "status", "because": "The Tollgate: equity $98,886.67 · -0.90% on the $99,789 baseline · cash $98,887 · 0 position(s)", "equity": 98886.67, "baseline": 99789.0, "unrealized": 0}
+{"ts": "2026-12-26T01:05:33+00:00", "agent": "condor", "action": "status", "because": "The Tollgate: equity $98,886.67 · -0.90% on the $99,789 baseline · cash $98,887 · 0 position(s)", "equity": 98886.67, "baseline": 99789.0, "unrealized": 0}
