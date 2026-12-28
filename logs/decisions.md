@@ -9,6 +9,7 @@
 - **18:06** · `hunter` **hold** — Trial budget spent: the Hunter is $2,508 down since 2026-09-30, past his $2,000 budget, so he stands down without reading the tape.
 - **23:31** · `steward` **hold** — Stood down by the owner's decision of 24 Dec 2026 (STRATEGY.md "Judged 23 Dec 2026"): after 60 sessions his bar was missed on all three lines and the strike test found nothing to mend, so no put, spread or covered call is sold.
 - **23:37** · `steward` **hold** — Stood down by the owner's decision of 24 Dec 2026 (STRATEGY.md "Judged 23 Dec 2026"): after 60 sessions his bar was missed on all three lines and the strike test found nothing to mend, so no put, spread or covered call is sold.
+- **23:47** · `steward` **hold** — Stood down by the owner's decision of 24 Dec 2026 (STRATEGY.md "Judged 23 Dec 2026"): after 60 sessions his bar was missed on all three lines and the strike test found nothing to mend, so no put, spread or covered call is sold.
 
 ## 2026-12-26
 
