@@ -5583,3 +5583,4 @@
 {"ts": "2026-12-26T16:24:29+00:00", "agent": "hunter", "action": "hold", "because": "No entry this weekend: nothing moved ≥ 1.5% (BTC/USD -1.0%, ETH/USD -0.7%). Cash is a position."}
 {"ts": "2026-12-26T16:30:25+00:00", "agent": "hunter", "action": "hold", "because": "No entry this weekend: nothing moved ≥ 1.5% (BTC/USD -1.2%, ETH/USD -0.9%). Cash is a position."}
 {"ts": "2026-12-28T13:51:06+00:00", "agent": "steward", "action": "hold", "because": "Stood down by the owner's decision of 24 Dec 2026 (STRATEGY.md \"Judged 23 Dec 2026\"): after 60 sessions his bar was missed on all three lines and the strike test found nothing to mend, so no put, spread or covered call is sold."}
+{"ts": "2026-12-28T14:06:07+00:00", "agent": "hunter", "action": "hold", "because": "The market is closed, so no opening order goes in: a limit placed on a shut market sits at the last session's prices until the sweep cancels it (rule 9). A late slot costs a retry, not a placement."}
