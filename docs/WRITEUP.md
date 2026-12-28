@@ -1,6 +1,6 @@
 # The Options Desk — one page
 
-*Generated 28 Dec 2026 23:54 UTC from the running system;
+*Generated 28 Dec 2026 23:55 UTC from the running system;
 every number below is imported from the code it describes.*
 
 ## AI logic
@@ -41,7 +41,7 @@ audit trail builds itself in public.
 
 ## The record so far
 
-5594 logged decisions · 522 trades/exits · 3551 deliberate holds ·
-1259 Risk Officer vetoes · by agent: {'risk': 152, 'steward': 3264, 'desk': 100, 'hunter': 2078}.
+5595 logged decisions · 522 trades/exits · 3552 deliberate holds ·
+1259 Risk Officer vetoes · by agent: {'risk': 152, 'steward': 3265, 'desk': 100, 'hunter': 2078}.
 The full plain-English log: [`logs/decisions.md`](../logs/decisions.md).
 New to options? [`HOW-IT-WORKS.md`](HOW-IT-WORKS.md) explains the whole desk without jargon.
