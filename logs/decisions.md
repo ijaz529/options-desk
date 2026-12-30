@@ -12,6 +12,7 @@
 - **20:45** · `steward` **hold** — Stood down by the owner's decision of 24 Dec 2026 (STRATEGY.md "Judged 23 Dec 2026"): after 60 sessions his bar was missed on all three lines and the strike test found nothing to mend, so no put, spread or covered call is sold.
 - **20:48** · `hunter` **hold** — Only 12 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round.
 - **20:51** · `hunter` **hold** — Only 9 minutes to the close — under the 60-minute floor for a new position to fill (rule 9). No opening order this round.
+- **20:52** · `steward` **hold** — Stood down by the owner's decision of 24 Dec 2026 (STRATEGY.md "Judged 23 Dec 2026"): after 60 sessions his bar was missed on all three lines and the strike test found nothing to mend, so no put, spread or covered call is sold.
 
 ## 2026-12-29
 
